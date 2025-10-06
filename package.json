@@ -1,0 +1,28 @@
+{
+  "name": "invitation-sender",
+  "version": "1.0.0",
+  "description": "Node.js program to send invitation emails and export results to Excel",
+  "main": "index.js",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "axios": "^0.27.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  },
+  "keywords": [
+    "nodejs",
+    "api",
+    "excel",
+    "invitation"
+  ],
+  "author": "",
+  "license": "MIT"
+}
